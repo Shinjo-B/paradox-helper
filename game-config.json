@@ -3,10 +3,11 @@
   "games": {
     "hoi4": {
       "name": "Hearts of Iron IV",
-      "version": null,
+      "version": "1.19.0.0.5a1c",
       "dlcs": "all",
       "wiki_base": "https://hoi4.paradoxwikis.com",
       "status_file": "games/hoi4/status.md",
+      "knowledge_dir": "knowledge/hoi4",
       "log_path": "~/.local/share/Paradox Interactive/Hearts of Iron IV/logs"
     },
     "ck3": {
@@ -15,6 +16,7 @@
       "dlcs": "all",
       "wiki_base": "https://ck3.paradoxwikis.com",
       "status_file": "games/ck3/status.md",
+      "knowledge_dir": "knowledge/ck3",
       "log_path": "~/.local/share/Paradox Interactive/Crusader Kings III/logs"
     },
     "stellaris": {
@@ -23,6 +25,7 @@
       "dlcs": "all",
       "wiki_base": "https://stellaris.paradoxwikis.com",
       "status_file": "games/stellaris/status.md",
+      "knowledge_dir": "knowledge/stellaris",
       "log_path": "~/.local/share/Paradox Interactive/Stellaris/logs"
     }
   }
